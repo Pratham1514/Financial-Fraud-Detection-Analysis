@@ -1,0 +1,20 @@
+# Dependencies & builds
+node_modules/
+web-dashboard/node_modules/
+web-dashboard/dist/
+dist/
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+.env
+.env.*

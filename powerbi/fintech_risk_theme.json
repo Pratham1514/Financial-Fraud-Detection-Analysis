@@ -1,0 +1,17 @@
+{
+  "name": "Fintech Risk Command Center",
+  "dataColors": ["#F43F5E", "#10B981", "#F59E0B", "#38BDF8", "#A855F7", "#64748B"],
+  "background": "#06090E",
+  "foreground": "#F1F5F9",
+  "tableAccent": "#F43F5E",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#0E131D" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#1E293B" } }, "radius": 10 }],
+        "title": [{ "show": true, "fontColor": { "solid": { "color": "#F1F5F9" } }, "fontSize": 12 }]
+      }
+    },
+    "page": { "*": { "background": [{ "color": { "solid": { "color": "#06090E" } }, "transparency": 0 }] } }
+  }
+}
