@@ -85,4 +85,4 @@ python python/generate_synthetic_data.py
 
 ## Author
 **Prathamesh Gite** — Data Analyst | Software Engineer @ Lionbridge Technologies  
-Portfolio: [prathameshgite-da.vercel.app](https://prathameshgite-da.vercel.app) · GitHub: [@Pratham1514](https://github.com/Pratham1514) · LinkedIn: [Prathamesh Gite](https://www.linkedin.com/in/prathamesh-gite-927949383/)
+Portfolio: [prathameshgite-da.vercel.app](https://prathameshgite-da.vercel.app) · GitHub: [@Pratham1514](https://github.com/Pratham1514) · LinkedIn: [Prathamesh Gite](https://www.linkedin.com/in/prathamesh-gite-da/)
